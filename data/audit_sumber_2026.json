@@ -1,0 +1,65 @@
+{
+  "sumber": "Data Penjualan Unit 3 Bulan Terakhir Jan - Mar 26.xlsx",
+  "sheet": "Data Ori",
+  "transaksi_total_semua_cabang": 410,
+  "transaksi_d540": 250,
+  "distribusi_cabang": {
+    "A": 250,
+    "B": 66,
+    "C": 94
+  },
+  "pemetaan_cabang_kode": {
+    "A": "D540",
+    "B": "D542",
+    "C": "D543"
+  },
+  "distribusi_bulan_cabang": [
+    {
+      "bulan": "2026-01",
+      "cabang": "A",
+      "jumlah": 100
+    },
+    {
+      "bulan": "2026-01",
+      "cabang": "B",
+      "jumlah": 29
+    },
+    {
+      "bulan": "2026-01",
+      "cabang": "C",
+      "jumlah": 30
+    },
+    {
+      "bulan": "2026-02",
+      "cabang": "A",
+      "jumlah": 90
+    },
+    {
+      "bulan": "2026-02",
+      "cabang": "B",
+      "jumlah": 22
+    },
+    {
+      "bulan": "2026-02",
+      "cabang": "C",
+      "jumlah": 37
+    },
+    {
+      "bulan": "2026-03",
+      "cabang": "A",
+      "jumlah": 60
+    },
+    {
+      "bulan": "2026-03",
+      "cabang": "B",
+      "jumlah": 15
+    },
+    {
+      "bulan": "2026-03",
+      "cabang": "C",
+      "jumlah": 27
+    }
+  ],
+  "status_data": "provisional; perlu konfirmasi rekap tutup bulan",
+  "catatan": "D540 sesuai histori model 2018-2025; D542 D543 tidak masuk forecast D540"
+}

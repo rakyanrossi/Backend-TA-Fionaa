@@ -1,0 +1,29 @@
+{
+    "feature_columns": [
+        "Tipe Unit Model",
+        "Tahun",
+        "Bulan",
+        "Triwulan",
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_6",
+        "lag_12",
+        "rolling_mean_3",
+        "rolling_mean_6",
+        "bulan_sin",
+        "bulan_cos"
+    ],
+    "tipe_mobil": [
+        "AYLA",
+        "GM BV",
+        "GM MB",
+        "GM PU",
+        "LUXIO",
+        "ROCKY",
+        "SIGRA",
+        "TERIOS",
+        "XENIA"
+    ],
+    "periode_terakhir": "2025-12"
+}

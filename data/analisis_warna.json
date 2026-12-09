@@ -1,0 +1,2418 @@
+{
+  "schema_version": 1,
+  "scope": "D540 / A",
+  "rows": [
+    {
+      "tahun": 2018,
+      "tipe": "AYLA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 41
+    },
+    {
+      "tahun": 2018,
+      "tipe": "AYLA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 38
+    },
+    {
+      "tahun": 2018,
+      "tipe": "AYLA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 33
+    },
+    {
+      "tahun": 2018,
+      "tipe": "AYLA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 39
+    },
+    {
+      "tahun": 2018,
+      "tipe": "AYLA",
+      "warna": "WHITE DSO",
+      "unit": 21
+    },
+    {
+      "tahun": 2018,
+      "tipe": "GM BV",
+      "warna": "BLACK METALIC DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2018,
+      "tipe": "GM BV",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2018,
+      "tipe": "GM BV",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 7
+    },
+    {
+      "tahun": 2018,
+      "tipe": "GM BV",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2018,
+      "tipe": "GM BV",
+      "warna": "WHITE DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2018,
+      "tipe": "GM MB",
+      "warna": "BLACK METALIC DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2018,
+      "tipe": "GM MB",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 9
+    },
+    {
+      "tahun": 2018,
+      "tipe": "GM MB",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2018,
+      "tipe": "GM MB",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 8
+    },
+    {
+      "tahun": 2018,
+      "tipe": "GM MB",
+      "warna": "WHITE DSO",
+      "unit": 9
+    },
+    {
+      "tahun": 2018,
+      "tipe": "GM PU",
+      "warna": "BLACK METALIC DSO",
+      "unit": 35
+    },
+    {
+      "tahun": 2018,
+      "tipe": "GM PU",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 40
+    },
+    {
+      "tahun": 2018,
+      "tipe": "GM PU",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 26
+    },
+    {
+      "tahun": 2018,
+      "tipe": "GM PU",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 36
+    },
+    {
+      "tahun": 2018,
+      "tipe": "GM PU",
+      "warna": "WHITE DSO",
+      "unit": 34
+    },
+    {
+      "tahun": 2018,
+      "tipe": "LUXIO",
+      "warna": "BLACK METALIC DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2018,
+      "tipe": "LUXIO",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2018,
+      "tipe": "LUXIO",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2018,
+      "tipe": "LUXIO",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2018,
+      "tipe": "LUXIO",
+      "warna": "WHITE DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2018,
+      "tipe": "SIGRA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 44
+    },
+    {
+      "tahun": 2018,
+      "tipe": "SIGRA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 48
+    },
+    {
+      "tahun": 2018,
+      "tipe": "SIGRA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 37
+    },
+    {
+      "tahun": 2018,
+      "tipe": "SIGRA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 35
+    },
+    {
+      "tahun": 2018,
+      "tipe": "SIGRA",
+      "warna": "WHITE DSO",
+      "unit": 31
+    },
+    {
+      "tahun": 2018,
+      "tipe": "SIRION",
+      "warna": "BLACK METALIC DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2018,
+      "tipe": "SIRION",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2018,
+      "tipe": "SIRION",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2018,
+      "tipe": "SIRION",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2018,
+      "tipe": "SIRION",
+      "warna": "WHITE DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2018,
+      "tipe": "TERIOS",
+      "warna": "BLACK METALIC DSO",
+      "unit": 58
+    },
+    {
+      "tahun": 2018,
+      "tipe": "TERIOS",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 53
+    },
+    {
+      "tahun": 2018,
+      "tipe": "TERIOS",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 57
+    },
+    {
+      "tahun": 2018,
+      "tipe": "TERIOS",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 49
+    },
+    {
+      "tahun": 2018,
+      "tipe": "TERIOS",
+      "warna": "WHITE DSO",
+      "unit": 52
+    },
+    {
+      "tahun": 2018,
+      "tipe": "XENIA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 64
+    },
+    {
+      "tahun": 2018,
+      "tipe": "XENIA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 63
+    },
+    {
+      "tahun": 2018,
+      "tipe": "XENIA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 59
+    },
+    {
+      "tahun": 2018,
+      "tipe": "XENIA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 58
+    },
+    {
+      "tahun": 2018,
+      "tipe": "XENIA",
+      "warna": "WHITE DSO",
+      "unit": 54
+    },
+    {
+      "tahun": 2019,
+      "tipe": "AYLA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 44
+    },
+    {
+      "tahun": 2019,
+      "tipe": "AYLA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 31
+    },
+    {
+      "tahun": 2019,
+      "tipe": "AYLA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 36
+    },
+    {
+      "tahun": 2019,
+      "tipe": "AYLA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 44
+    },
+    {
+      "tahun": 2019,
+      "tipe": "AYLA",
+      "warna": "WHITE DSO",
+      "unit": 33
+    },
+    {
+      "tahun": 2019,
+      "tipe": "GM BV",
+      "warna": "BLACK METALIC DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2019,
+      "tipe": "GM BV",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 10
+    },
+    {
+      "tahun": 2019,
+      "tipe": "GM BV",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2019,
+      "tipe": "GM BV",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2019,
+      "tipe": "GM BV",
+      "warna": "WHITE DSO",
+      "unit": 13
+    },
+    {
+      "tahun": 2019,
+      "tipe": "GM MB",
+      "warna": "BLACK METALIC DSO",
+      "unit": 8
+    },
+    {
+      "tahun": 2019,
+      "tipe": "GM MB",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 11
+    },
+    {
+      "tahun": 2019,
+      "tipe": "GM MB",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2019,
+      "tipe": "GM MB",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2019,
+      "tipe": "GM MB",
+      "warna": "WHITE DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2019,
+      "tipe": "GM PU",
+      "warna": "BLACK METALIC DSO",
+      "unit": 42
+    },
+    {
+      "tahun": 2019,
+      "tipe": "GM PU",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 43
+    },
+    {
+      "tahun": 2019,
+      "tipe": "GM PU",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 43
+    },
+    {
+      "tahun": 2019,
+      "tipe": "GM PU",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 43
+    },
+    {
+      "tahun": 2019,
+      "tipe": "GM PU",
+      "warna": "WHITE DSO",
+      "unit": 36
+    },
+    {
+      "tahun": 2019,
+      "tipe": "LUXIO",
+      "warna": "BLACK METALIC DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2019,
+      "tipe": "LUXIO",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 8
+    },
+    {
+      "tahun": 2019,
+      "tipe": "LUXIO",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2019,
+      "tipe": "LUXIO",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2019,
+      "tipe": "LUXIO",
+      "warna": "WHITE DSO",
+      "unit": 7
+    },
+    {
+      "tahun": 2019,
+      "tipe": "SIGRA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 46
+    },
+    {
+      "tahun": 2019,
+      "tipe": "SIGRA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 29
+    },
+    {
+      "tahun": 2019,
+      "tipe": "SIGRA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 53
+    },
+    {
+      "tahun": 2019,
+      "tipe": "SIGRA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 41
+    },
+    {
+      "tahun": 2019,
+      "tipe": "SIGRA",
+      "warna": "WHITE DSO",
+      "unit": 27
+    },
+    {
+      "tahun": 2019,
+      "tipe": "SIRION",
+      "warna": "BLACK METALIC DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2019,
+      "tipe": "SIRION",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2019,
+      "tipe": "SIRION",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2019,
+      "tipe": "SIRION",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2019,
+      "tipe": "SIRION",
+      "warna": "WHITE DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2019,
+      "tipe": "TERIOS",
+      "warna": "BLACK METALIC DSO",
+      "unit": 71
+    },
+    {
+      "tahun": 2019,
+      "tipe": "TERIOS",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 57
+    },
+    {
+      "tahun": 2019,
+      "tipe": "TERIOS",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 58
+    },
+    {
+      "tahun": 2019,
+      "tipe": "TERIOS",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 48
+    },
+    {
+      "tahun": 2019,
+      "tipe": "TERIOS",
+      "warna": "WHITE DSO",
+      "unit": 56
+    },
+    {
+      "tahun": 2019,
+      "tipe": "XENIA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 54
+    },
+    {
+      "tahun": 2019,
+      "tipe": "XENIA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 69
+    },
+    {
+      "tahun": 2019,
+      "tipe": "XENIA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 66
+    },
+    {
+      "tahun": 2019,
+      "tipe": "XENIA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 64
+    },
+    {
+      "tahun": 2019,
+      "tipe": "XENIA",
+      "warna": "WHITE DSO",
+      "unit": 68
+    },
+    {
+      "tahun": 2020,
+      "tipe": "AYLA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 12
+    },
+    {
+      "tahun": 2020,
+      "tipe": "AYLA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 18
+    },
+    {
+      "tahun": 2020,
+      "tipe": "AYLA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 12
+    },
+    {
+      "tahun": 2020,
+      "tipe": "AYLA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 13
+    },
+    {
+      "tahun": 2020,
+      "tipe": "AYLA",
+      "warna": "WHITE DSO",
+      "unit": 9
+    },
+    {
+      "tahun": 2020,
+      "tipe": "GM BV",
+      "warna": "BLACK METALIC DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2020,
+      "tipe": "GM BV",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2020,
+      "tipe": "GM BV",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2020,
+      "tipe": "GM BV",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2020,
+      "tipe": "GM MB",
+      "warna": "BLACK METALIC DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2020,
+      "tipe": "GM MB",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2020,
+      "tipe": "GM MB",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2020,
+      "tipe": "GM MB",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2020,
+      "tipe": "GM MB",
+      "warna": "WHITE DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2020,
+      "tipe": "GM PU",
+      "warna": "BLACK METALIC DSO",
+      "unit": 19
+    },
+    {
+      "tahun": 2020,
+      "tipe": "GM PU",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 16
+    },
+    {
+      "tahun": 2020,
+      "tipe": "GM PU",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 18
+    },
+    {
+      "tahun": 2020,
+      "tipe": "GM PU",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 14
+    },
+    {
+      "tahun": 2020,
+      "tipe": "GM PU",
+      "warna": "WHITE DSO",
+      "unit": 17
+    },
+    {
+      "tahun": 2020,
+      "tipe": "LUXIO",
+      "warna": "BLACK METALIC DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2020,
+      "tipe": "LUXIO",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2020,
+      "tipe": "LUXIO",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2020,
+      "tipe": "LUXIO",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2020,
+      "tipe": "SIGRA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 13
+    },
+    {
+      "tahun": 2020,
+      "tipe": "SIGRA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 10
+    },
+    {
+      "tahun": 2020,
+      "tipe": "SIGRA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 13
+    },
+    {
+      "tahun": 2020,
+      "tipe": "SIGRA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 16
+    },
+    {
+      "tahun": 2020,
+      "tipe": "SIGRA",
+      "warna": "WHITE DSO",
+      "unit": 12
+    },
+    {
+      "tahun": 2020,
+      "tipe": "SIRION",
+      "warna": "BLACK METALIC DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2020,
+      "tipe": "SIRION",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2020,
+      "tipe": "SIRION",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2020,
+      "tipe": "SIRION",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2020,
+      "tipe": "SIRION",
+      "warna": "WHITE DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2020,
+      "tipe": "TERIOS",
+      "warna": "BLACK METALIC DSO",
+      "unit": 21
+    },
+    {
+      "tahun": 2020,
+      "tipe": "TERIOS",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 16
+    },
+    {
+      "tahun": 2020,
+      "tipe": "TERIOS",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 21
+    },
+    {
+      "tahun": 2020,
+      "tipe": "TERIOS",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 23
+    },
+    {
+      "tahun": 2020,
+      "tipe": "TERIOS",
+      "warna": "WHITE DSO",
+      "unit": 15
+    },
+    {
+      "tahun": 2020,
+      "tipe": "XENIA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 29
+    },
+    {
+      "tahun": 2020,
+      "tipe": "XENIA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 22
+    },
+    {
+      "tahun": 2020,
+      "tipe": "XENIA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 20
+    },
+    {
+      "tahun": 2020,
+      "tipe": "XENIA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 19
+    },
+    {
+      "tahun": 2020,
+      "tipe": "XENIA",
+      "warna": "WHITE DSO",
+      "unit": 20
+    },
+    {
+      "tahun": 2021,
+      "tipe": "AYLA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 22
+    },
+    {
+      "tahun": 2021,
+      "tipe": "AYLA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 34
+    },
+    {
+      "tahun": 2021,
+      "tipe": "AYLA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 25
+    },
+    {
+      "tahun": 2021,
+      "tipe": "AYLA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 27
+    },
+    {
+      "tahun": 2021,
+      "tipe": "AYLA",
+      "warna": "WHITE DSO",
+      "unit": 20
+    },
+    {
+      "tahun": 2021,
+      "tipe": "GM BV",
+      "warna": "BLACK METALIC DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2021,
+      "tipe": "GM BV",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2021,
+      "tipe": "GM BV",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2021,
+      "tipe": "GM BV",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2021,
+      "tipe": "GM BV",
+      "warna": "WHITE DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2021,
+      "tipe": "GM MB",
+      "warna": "BLACK METALIC DSO",
+      "unit": 7
+    },
+    {
+      "tahun": 2021,
+      "tipe": "GM MB",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2021,
+      "tipe": "GM MB",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 7
+    },
+    {
+      "tahun": 2021,
+      "tipe": "GM MB",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2021,
+      "tipe": "GM MB",
+      "warna": "WHITE DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2021,
+      "tipe": "GM PU",
+      "warna": "BLACK METALIC DSO",
+      "unit": 35
+    },
+    {
+      "tahun": 2021,
+      "tipe": "GM PU",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 23
+    },
+    {
+      "tahun": 2021,
+      "tipe": "GM PU",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 29
+    },
+    {
+      "tahun": 2021,
+      "tipe": "GM PU",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 25
+    },
+    {
+      "tahun": 2021,
+      "tipe": "GM PU",
+      "warna": "WHITE DSO",
+      "unit": 20
+    },
+    {
+      "tahun": 2021,
+      "tipe": "LUXIO",
+      "warna": "BLACK METALIC DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2021,
+      "tipe": "LUXIO",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2021,
+      "tipe": "LUXIO",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2021,
+      "tipe": "LUXIO",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2021,
+      "tipe": "LUXIO",
+      "warna": "WHITE DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2021,
+      "tipe": "ROCKY",
+      "warna": "BLACK METALIC DSO",
+      "unit": 7
+    },
+    {
+      "tahun": 2021,
+      "tipe": "ROCKY",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2021,
+      "tipe": "ROCKY",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 10
+    },
+    {
+      "tahun": 2021,
+      "tipe": "ROCKY",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 7
+    },
+    {
+      "tahun": 2021,
+      "tipe": "ROCKY",
+      "warna": "WHITE DSO",
+      "unit": 7
+    },
+    {
+      "tahun": 2021,
+      "tipe": "SIGRA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 33
+    },
+    {
+      "tahun": 2021,
+      "tipe": "SIGRA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 30
+    },
+    {
+      "tahun": 2021,
+      "tipe": "SIGRA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 22
+    },
+    {
+      "tahun": 2021,
+      "tipe": "SIGRA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 22
+    },
+    {
+      "tahun": 2021,
+      "tipe": "SIGRA",
+      "warna": "WHITE DSO",
+      "unit": 25
+    },
+    {
+      "tahun": 2021,
+      "tipe": "SIRION",
+      "warna": "BLACK METALIC DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2021,
+      "tipe": "SIRION",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2021,
+      "tipe": "SIRION",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2021,
+      "tipe": "SIRION",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2021,
+      "tipe": "SIRION",
+      "warna": "WHITE DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2021,
+      "tipe": "TERIOS",
+      "warna": "BLACK METALIC DSO",
+      "unit": 36
+    },
+    {
+      "tahun": 2021,
+      "tipe": "TERIOS",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 58
+    },
+    {
+      "tahun": 2021,
+      "tipe": "TERIOS",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 42
+    },
+    {
+      "tahun": 2021,
+      "tipe": "TERIOS",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 37
+    },
+    {
+      "tahun": 2021,
+      "tipe": "TERIOS",
+      "warna": "WHITE DSO",
+      "unit": 47
+    },
+    {
+      "tahun": 2021,
+      "tipe": "XENIA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 37
+    },
+    {
+      "tahun": 2021,
+      "tipe": "XENIA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 43
+    },
+    {
+      "tahun": 2021,
+      "tipe": "XENIA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 45
+    },
+    {
+      "tahun": 2021,
+      "tipe": "XENIA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 44
+    },
+    {
+      "tahun": 2021,
+      "tipe": "XENIA",
+      "warna": "WHITE DSO",
+      "unit": 49
+    },
+    {
+      "tahun": 2022,
+      "tipe": "AYLA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2022,
+      "tipe": "AYLA",
+      "warna": "ORANGE METALLIC DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2022,
+      "tipe": "AYLA",
+      "warna": "RED SOLID DSO",
+      "unit": 8
+    },
+    {
+      "tahun": 2022,
+      "tipe": "AYLA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 15
+    },
+    {
+      "tahun": 2022,
+      "tipe": "AYLA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 19
+    },
+    {
+      "tahun": 2022,
+      "tipe": "AYLA",
+      "warna": "WHITE DSO",
+      "unit": 67
+    },
+    {
+      "tahun": 2022,
+      "tipe": "AYLA",
+      "warna": "Yellow Metallic DSO",
+      "unit": 11
+    },
+    {
+      "tahun": 2022,
+      "tipe": "GM BV",
+      "warna": "WHITE DSO",
+      "unit": 18
+    },
+    {
+      "tahun": 2022,
+      "tipe": "GM MB",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 22
+    },
+    {
+      "tahun": 2022,
+      "tipe": "GM MB",
+      "warna": "ULTRA BLACK DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2022,
+      "tipe": "GM MB",
+      "warna": "WHITE DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2022,
+      "tipe": "GM PU",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2022,
+      "tipe": "GM PU",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 20
+    },
+    {
+      "tahun": 2022,
+      "tipe": "GM PU",
+      "warna": "ULTRA BLACK DSO",
+      "unit": 60
+    },
+    {
+      "tahun": 2022,
+      "tipe": "GM PU",
+      "warna": "WHITE DSO",
+      "unit": 46
+    },
+    {
+      "tahun": 2022,
+      "tipe": "LUXIO",
+      "warna": "BLACK METALIC DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2022,
+      "tipe": "LUXIO",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2022,
+      "tipe": "LUXIO",
+      "warna": "WHITE DSO",
+      "unit": 8
+    },
+    {
+      "tahun": 2022,
+      "tipe": "ROCKY",
+      "warna": "COMPAGNO RED 2 TONE DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2022,
+      "tipe": "ROCKY",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2022,
+      "tipe": "ROCKY",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2022,
+      "tipe": "ROCKY",
+      "warna": "SHINING PEARL WHITE DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2022,
+      "tipe": "ROCKY",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 14
+    },
+    {
+      "tahun": 2022,
+      "tipe": "ROCKY",
+      "warna": "WHITE DSO",
+      "unit": 24
+    },
+    {
+      "tahun": 2022,
+      "tipe": "ROCKY",
+      "warna": "Yellow Metallic DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2022,
+      "tipe": "SIGRA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2022,
+      "tipe": "SIGRA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 7
+    },
+    {
+      "tahun": 2022,
+      "tipe": "SIGRA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 23
+    },
+    {
+      "tahun": 2022,
+      "tipe": "SIGRA",
+      "warna": "WHITE DSO",
+      "unit": 52
+    },
+    {
+      "tahun": 2022,
+      "tipe": "SIRION",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2022,
+      "tipe": "SIRION",
+      "warna": "RED LAVA METALLIC DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2022,
+      "tipe": "SIRION",
+      "warna": "WHITE DSO",
+      "unit": 10
+    },
+    {
+      "tahun": 2022,
+      "tipe": "TERIOS",
+      "warna": "BLACK METALIC DSO",
+      "unit": 79
+    },
+    {
+      "tahun": 2022,
+      "tipe": "TERIOS",
+      "warna": "BRONZE DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2022,
+      "tipe": "TERIOS",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2022,
+      "tipe": "TERIOS",
+      "warna": "SCARLET RED METALLIC DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2022,
+      "tipe": "TERIOS",
+      "warna": "WHITE DSO",
+      "unit": 54
+    },
+    {
+      "tahun": 2022,
+      "tipe": "XENIA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 110
+    },
+    {
+      "tahun": 2022,
+      "tipe": "XENIA",
+      "warna": "COMPAGNO RED DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2022,
+      "tipe": "XENIA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 11
+    },
+    {
+      "tahun": 2022,
+      "tipe": "XENIA",
+      "warna": "GREENISH GUN METAL DSO",
+      "unit": 7
+    },
+    {
+      "tahun": 2022,
+      "tipe": "XENIA",
+      "warna": "PURPLISH SILVER DSO",
+      "unit": 9
+    },
+    {
+      "tahun": 2022,
+      "tipe": "XENIA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 26
+    },
+    {
+      "tahun": 2022,
+      "tipe": "XENIA",
+      "warna": "WHITE DSO",
+      "unit": 133
+    },
+    {
+      "tahun": 2023,
+      "tipe": "AYLA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2023,
+      "tipe": "AYLA",
+      "warna": "ORANGE METALLIC DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2023,
+      "tipe": "AYLA",
+      "warna": "RED SOLID DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2023,
+      "tipe": "AYLA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2023,
+      "tipe": "AYLA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2023,
+      "tipe": "AYLA",
+      "warna": "WHITE DSO",
+      "unit": 14
+    },
+    {
+      "tahun": 2023,
+      "tipe": "AYLA",
+      "warna": "Yellow Metallic DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2023,
+      "tipe": "GM BV",
+      "warna": "WHITE DSO",
+      "unit": 18
+    },
+    {
+      "tahun": 2023,
+      "tipe": "GM MB",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2023,
+      "tipe": "GM MB",
+      "warna": "ULTRA BLACK DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2023,
+      "tipe": "GM MB",
+      "warna": "WHITE DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2023,
+      "tipe": "GM PU",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 11
+    },
+    {
+      "tahun": 2023,
+      "tipe": "GM PU",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 38
+    },
+    {
+      "tahun": 2023,
+      "tipe": "GM PU",
+      "warna": "ULTRA BLACK DSO",
+      "unit": 61
+    },
+    {
+      "tahun": 2023,
+      "tipe": "GM PU",
+      "warna": "WHITE DSO",
+      "unit": 76
+    },
+    {
+      "tahun": 2023,
+      "tipe": "LUXIO",
+      "warna": "BLACK METALIC DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2023,
+      "tipe": "LUXIO",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2023,
+      "tipe": "LUXIO",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2023,
+      "tipe": "LUXIO",
+      "warna": "WHITE DSO",
+      "unit": 8
+    },
+    {
+      "tahun": 2023,
+      "tipe": "NEW AYLA",
+      "warna": "COMPAGNO RED DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2023,
+      "tipe": "NEW AYLA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2023,
+      "tipe": "NEW AYLA",
+      "warna": "Metallic Orange DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2023,
+      "tipe": "NEW AYLA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 11
+    },
+    {
+      "tahun": 2023,
+      "tipe": "NEW AYLA",
+      "warna": "Ruby Red Metallic DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2023,
+      "tipe": "NEW AYLA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 12
+    },
+    {
+      "tahun": 2023,
+      "tipe": "NEW AYLA",
+      "warna": "WHITE DSO",
+      "unit": 34
+    },
+    {
+      "tahun": 2023,
+      "tipe": "NEW AYLA",
+      "warna": "Yellow Metallic DSO",
+      "unit": 7
+    },
+    {
+      "tahun": 2023,
+      "tipe": "ROCKY",
+      "warna": "COMPAGNO RED 2 TONE DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2023,
+      "tipe": "ROCKY",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2023,
+      "tipe": "ROCKY",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 12
+    },
+    {
+      "tahun": 2023,
+      "tipe": "ROCKY",
+      "warna": "SHINING PEARL WHITE DSO",
+      "unit": 8
+    },
+    {
+      "tahun": 2023,
+      "tipe": "ROCKY",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 10
+    },
+    {
+      "tahun": 2023,
+      "tipe": "ROCKY",
+      "warna": "WHITE DSO",
+      "unit": 23
+    },
+    {
+      "tahun": 2023,
+      "tipe": "ROCKY",
+      "warna": "Yellow Metallic DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2023,
+      "tipe": "SIGRA",
+      "warna": "BRONZE METALLIC DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2023,
+      "tipe": "SIGRA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 24
+    },
+    {
+      "tahun": 2023,
+      "tipe": "SIGRA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 37
+    },
+    {
+      "tahun": 2023,
+      "tipe": "SIGRA",
+      "warna": "SCARLET RED METALLIC DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2023,
+      "tipe": "SIGRA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 75
+    },
+    {
+      "tahun": 2023,
+      "tipe": "SIGRA",
+      "warna": "WHITE DSO",
+      "unit": 116
+    },
+    {
+      "tahun": 2023,
+      "tipe": "SIRION",
+      "warna": "Granite Gray DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2023,
+      "tipe": "SIRION",
+      "warna": "WHITE DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2023,
+      "tipe": "TERIOS",
+      "warna": "BLACK METALIC DSO",
+      "unit": 164
+    },
+    {
+      "tahun": 2023,
+      "tipe": "TERIOS",
+      "warna": "BRONZE DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2023,
+      "tipe": "TERIOS",
+      "warna": "BRONZE METALLIC DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2023,
+      "tipe": "TERIOS",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2023,
+      "tipe": "TERIOS",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 8
+    },
+    {
+      "tahun": 2023,
+      "tipe": "TERIOS",
+      "warna": "SCARLET RED METALLIC DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2023,
+      "tipe": "TERIOS",
+      "warna": "WHITE DSO",
+      "unit": 148
+    },
+    {
+      "tahun": 2023,
+      "tipe": "XENIA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 129
+    },
+    {
+      "tahun": 2023,
+      "tipe": "XENIA",
+      "warna": "BLACK PURPLISH SILVER 2 TONE",
+      "unit": 1
+    },
+    {
+      "tahun": 2023,
+      "tipe": "XENIA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 18
+    },
+    {
+      "tahun": 2023,
+      "tipe": "XENIA",
+      "warna": "GREENISH GUN METAL DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2023,
+      "tipe": "XENIA",
+      "warna": "PURPLISH SILVER DSO",
+      "unit": 15
+    },
+    {
+      "tahun": 2023,
+      "tipe": "XENIA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 22
+    },
+    {
+      "tahun": 2023,
+      "tipe": "XENIA",
+      "warna": "WHITE DSO",
+      "unit": 159
+    },
+    {
+      "tahun": 2024,
+      "tipe": "GM BV",
+      "warna": "WHITE DSO",
+      "unit": 25
+    },
+    {
+      "tahun": 2024,
+      "tipe": "GM MB",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2024,
+      "tipe": "GM MB",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2024,
+      "tipe": "GM MB",
+      "warna": "ULTRA BLACK DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2024,
+      "tipe": "GM MB",
+      "warna": "WHITE DSO",
+      "unit": 10
+    },
+    {
+      "tahun": 2024,
+      "tipe": "GM PU",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 21
+    },
+    {
+      "tahun": 2024,
+      "tipe": "GM PU",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 87
+    },
+    {
+      "tahun": 2024,
+      "tipe": "GM PU",
+      "warna": "ULTRA BLACK DSO",
+      "unit": 106
+    },
+    {
+      "tahun": 2024,
+      "tipe": "GM PU",
+      "warna": "WHITE DSO",
+      "unit": 97
+    },
+    {
+      "tahun": 2024,
+      "tipe": "LUXIO",
+      "warna": "BLACK METALIC DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2024,
+      "tipe": "LUXIO",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2024,
+      "tipe": "LUXIO",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2024,
+      "tipe": "LUXIO",
+      "warna": "WHITE DSO",
+      "unit": 16
+    },
+    {
+      "tahun": 2024,
+      "tipe": "NEW AYLA",
+      "warna": "COMPAGNO RED DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2024,
+      "tipe": "NEW AYLA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2024,
+      "tipe": "NEW AYLA",
+      "warna": "METALLIC ORANGE DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2024,
+      "tipe": "NEW AYLA",
+      "warna": "Metallic Orange DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2024,
+      "tipe": "NEW AYLA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 11
+    },
+    {
+      "tahun": 2024,
+      "tipe": "NEW AYLA",
+      "warna": "RUBY RED METALLIC DSO",
+      "unit": 8
+    },
+    {
+      "tahun": 2024,
+      "tipe": "NEW AYLA",
+      "warna": "Ruby Red Metallic DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2024,
+      "tipe": "NEW AYLA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 21
+    },
+    {
+      "tahun": 2024,
+      "tipe": "NEW AYLA",
+      "warna": "WHITE DSO",
+      "unit": 35
+    },
+    {
+      "tahun": 2024,
+      "tipe": "NEW AYLA",
+      "warna": "Yellow Metallic DSO",
+      "unit": 8
+    },
+    {
+      "tahun": 2024,
+      "tipe": "ROCKY",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2024,
+      "tipe": "ROCKY",
+      "warna": "ICY WHITE 2 TONE DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2024,
+      "tipe": "ROCKY",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2024,
+      "tipe": "ROCKY",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 13
+    },
+    {
+      "tahun": 2024,
+      "tipe": "ROCKY",
+      "warna": "WHITE DSO",
+      "unit": 16
+    },
+    {
+      "tahun": 2024,
+      "tipe": "ROCKY",
+      "warna": "Yellow Metallic DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2024,
+      "tipe": "SIGRA",
+      "warna": "BRONZE METALLIC DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2024,
+      "tipe": "SIGRA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 18
+    },
+    {
+      "tahun": 2024,
+      "tipe": "SIGRA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 30
+    },
+    {
+      "tahun": 2024,
+      "tipe": "SIGRA",
+      "warna": "SCARLET RED METALLIC DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2024,
+      "tipe": "SIGRA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 60
+    },
+    {
+      "tahun": 2024,
+      "tipe": "SIGRA",
+      "warna": "WHITE DSO",
+      "unit": 102
+    },
+    {
+      "tahun": 2024,
+      "tipe": "SIRION",
+      "warna": "Granite Gray DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2024,
+      "tipe": "TERIOS",
+      "warna": "BLACK METALIC DSO",
+      "unit": 149
+    },
+    {
+      "tahun": 2024,
+      "tipe": "TERIOS",
+      "warna": "BRONZE METALLIC DSO",
+      "unit": 7
+    },
+    {
+      "tahun": 2024,
+      "tipe": "TERIOS",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 25
+    },
+    {
+      "tahun": 2024,
+      "tipe": "TERIOS",
+      "warna": "GREENISH GUN METAL DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2024,
+      "tipe": "TERIOS",
+      "warna": "SCARLET RED METALLIC DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2024,
+      "tipe": "TERIOS",
+      "warna": "WHITE DSO",
+      "unit": 202
+    },
+    {
+      "tahun": 2024,
+      "tipe": "XENIA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 83
+    },
+    {
+      "tahun": 2024,
+      "tipe": "XENIA",
+      "warna": "BLACK WHITE TWO TONE",
+      "unit": 1
+    },
+    {
+      "tahun": 2024,
+      "tipe": "XENIA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 13
+    },
+    {
+      "tahun": 2024,
+      "tipe": "XENIA",
+      "warna": "GREENISH GUN METAL DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2024,
+      "tipe": "XENIA",
+      "warna": "PURPLISH SILVER DSO",
+      "unit": 7
+    },
+    {
+      "tahun": 2024,
+      "tipe": "XENIA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 15
+    },
+    {
+      "tahun": 2024,
+      "tipe": "XENIA",
+      "warna": "WHITE DSO",
+      "unit": 102
+    },
+    {
+      "tahun": 2025,
+      "tipe": "GM BV",
+      "warna": "WHITE DSO",
+      "unit": 67
+    },
+    {
+      "tahun": 2025,
+      "tipe": "GM MB",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2025,
+      "tipe": "GM MB",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2025,
+      "tipe": "GM MB",
+      "warna": "ULTRA BLACK DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2025,
+      "tipe": "GM MB",
+      "warna": "WHITE DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2025,
+      "tipe": "GM PU",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 41
+    },
+    {
+      "tahun": 2025,
+      "tipe": "GM PU",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 104
+    },
+    {
+      "tahun": 2025,
+      "tipe": "GM PU",
+      "warna": "ULTRA BLACK DSO",
+      "unit": 125
+    },
+    {
+      "tahun": 2025,
+      "tipe": "GM PU",
+      "warna": "WHITE DSO",
+      "unit": 147
+    },
+    {
+      "tahun": 2025,
+      "tipe": "LUXIO",
+      "warna": "BLACK METALIC DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2025,
+      "tipe": "LUXIO",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2025,
+      "tipe": "LUXIO",
+      "warna": "WHITE DSO",
+      "unit": 13
+    },
+    {
+      "tahun": 2025,
+      "tipe": "NEW AYLA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2025,
+      "tipe": "NEW AYLA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2025,
+      "tipe": "NEW AYLA",
+      "warna": "RUBY RED METALLIC DSO",
+      "unit": 9
+    },
+    {
+      "tahun": 2025,
+      "tipe": "NEW AYLA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2025,
+      "tipe": "NEW AYLA",
+      "warna": "WHITE DSO",
+      "unit": 32
+    },
+    {
+      "tahun": 2025,
+      "tipe": "NEW AYLA",
+      "warna": "Yellow Metallic DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2025,
+      "tipe": "NEW ROCKY",
+      "warna": "SHINING PEARL WHITE DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2025,
+      "tipe": "NEW ROCKY",
+      "warna": "WHITE DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2025,
+      "tipe": "ROCKY",
+      "warna": "COMPAGNO RED 2 TONE DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2025,
+      "tipe": "ROCKY",
+      "warna": "COMPAGNO RED DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2025,
+      "tipe": "ROCKY",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2025,
+      "tipe": "ROCKY",
+      "warna": "SHINING PEARL WHITE DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2025,
+      "tipe": "ROCKY",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 8
+    },
+    {
+      "tahun": 2025,
+      "tipe": "ROCKY",
+      "warna": "WHITE DSO",
+      "unit": 13
+    },
+    {
+      "tahun": 2025,
+      "tipe": "SIGRA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2025,
+      "tipe": "SIGRA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 16
+    },
+    {
+      "tahun": 2025,
+      "tipe": "SIGRA",
+      "warna": "SCARLET RED METALLIC DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2025,
+      "tipe": "SIGRA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 22
+    },
+    {
+      "tahun": 2025,
+      "tipe": "SIGRA",
+      "warna": "WHITE DSO",
+      "unit": 62
+    },
+    {
+      "tahun": 2025,
+      "tipe": "SIRION",
+      "warna": "WHITE DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2025,
+      "tipe": "TERIOS",
+      "warna": "BLACK METALIC DSO",
+      "unit": 114
+    },
+    {
+      "tahun": 2025,
+      "tipe": "TERIOS",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 14
+    },
+    {
+      "tahun": 2025,
+      "tipe": "TERIOS",
+      "warna": "SCARLET RED METALLIC DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2025,
+      "tipe": "TERIOS",
+      "warna": "WHITE DSO",
+      "unit": 134
+    },
+    {
+      "tahun": 2025,
+      "tipe": "XENIA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 33
+    },
+    {
+      "tahun": 2025,
+      "tipe": "XENIA",
+      "warna": "BLACK WHITE TWO TONE",
+      "unit": 3
+    },
+    {
+      "tahun": 2025,
+      "tipe": "XENIA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2025,
+      "tipe": "XENIA",
+      "warna": "PURPLISH SILVER DSO",
+      "unit": 8
+    },
+    {
+      "tahun": 2025,
+      "tipe": "XENIA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2025,
+      "tipe": "XENIA",
+      "warna": "WHITE DSO",
+      "unit": 44
+    },
+    {
+      "tahun": 2026,
+      "tipe": "GM BV",
+      "warna": "WHITE DSO",
+      "unit": 4
+    },
+    {
+      "tahun": 2026,
+      "tipe": "GM MB",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2026,
+      "tipe": "GM MB",
+      "warna": "WHITE DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2026,
+      "tipe": "GM PU",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2026,
+      "tipe": "GM PU",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 30
+    },
+    {
+      "tahun": 2026,
+      "tipe": "GM PU",
+      "warna": "ULTRA BLACK DSO",
+      "unit": 36
+    },
+    {
+      "tahun": 2026,
+      "tipe": "GM PU",
+      "warna": "WHITE DSO",
+      "unit": 47
+    },
+    {
+      "tahun": 2026,
+      "tipe": "LUXIO",
+      "warna": "CLASSIC SILVER DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2026,
+      "tipe": "LUXIO",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2026,
+      "tipe": "LUXIO",
+      "warna": "WHITE DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2026,
+      "tipe": "NEW AYLA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2026,
+      "tipe": "NEW AYLA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2026,
+      "tipe": "NEW AYLA",
+      "warna": "WHITE DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2026,
+      "tipe": "NEW ROCKY",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2026,
+      "tipe": "NEW ROCKY",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2026,
+      "tipe": "NEW ROCKY",
+      "warna": "WHITE DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2026,
+      "tipe": "SIGRA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2026,
+      "tipe": "SIGRA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 6
+    },
+    {
+      "tahun": 2026,
+      "tipe": "SIGRA",
+      "warna": "ULTRA BLACK SOLID DSO",
+      "unit": 5
+    },
+    {
+      "tahun": 2026,
+      "tipe": "SIGRA",
+      "warna": "WHITE DSO",
+      "unit": 15
+    },
+    {
+      "tahun": 2026,
+      "tipe": "TERIOS",
+      "warna": "BLACK METALIC DSO",
+      "unit": 17
+    },
+    {
+      "tahun": 2026,
+      "tipe": "TERIOS",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 3
+    },
+    {
+      "tahun": 2026,
+      "tipe": "TERIOS",
+      "warna": "WHITE DSO",
+      "unit": 32
+    },
+    {
+      "tahun": 2026,
+      "tipe": "XENIA",
+      "warna": "BLACK METALIC DSO",
+      "unit": 7
+    },
+    {
+      "tahun": 2026,
+      "tipe": "XENIA",
+      "warna": "BLACK WHITE TWO TONE",
+      "unit": 1
+    },
+    {
+      "tahun": 2026,
+      "tipe": "XENIA",
+      "warna": "GLITTERING SILVER DSO",
+      "unit": 1
+    },
+    {
+      "tahun": 2026,
+      "tipe": "XENIA",
+      "warna": "ROCK GREY METALLIC DSO",
+      "unit": 2
+    },
+    {
+      "tahun": 2026,
+      "tipe": "XENIA",
+      "warna": "WHITE DSO",
+      "unit": 4
+    }
+  ]
+}

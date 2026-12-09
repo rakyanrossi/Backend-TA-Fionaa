@@ -1,0 +1,8 @@
+# Gunakan Python 3.11 atau 3.12 untuk kompatibilitas paket.
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+scikit-learn==1.6.1
+joblib>=1.4,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+openpyxl>=3.1.5,<4
